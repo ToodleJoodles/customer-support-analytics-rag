@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local data / vector / study artifacts
+data/raw/*.csv
+data/processed/*.parquet
+PREP.md
+prep.md
+.agy/
+.antigravity/
